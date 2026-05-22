@@ -1,0 +1,31 @@
+
+> global-leopard-city-pro@1.0.0 dev
+> cross-env NODE_ENV=development PORT=5000 BASE_PATH=/ tsx server/index.ts
+
+[1G[0K[server] listening on http://0.0.0.0:5000
+[2m6:36:33 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mFailed to fetch news TypeError: Failed to fetch
+    at fetchNews (http://localhost:5000/src/components/news/RealTimeTicker.tsx:118:24)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:37:06 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/news/RealTimeTicker.tsx[22m

@@ -1,0 +1,34 @@
+
+> global-leopard-city-pro@1.0.0 dev
+> cross-env NODE_ENV=development PORT=5000 BASE_PATH=/ tsx server/index.ts
+
+[1G[0K[server] listening on http://0.0.0.0:5000
+[2m6:13:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[routes] error: Failed query: select "key", "value", "updated_at" from "settings" where "settings"."key" = $1
+params: telegram_url
+[2m6:14:52 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m`DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+[2m6:14:52 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mWarning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.

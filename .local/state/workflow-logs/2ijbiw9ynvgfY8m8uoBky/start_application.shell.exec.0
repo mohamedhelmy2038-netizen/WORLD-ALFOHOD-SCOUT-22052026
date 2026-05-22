@@ -1,0 +1,673 @@
+
+> global-leopard-city-pro@1.0.0 dev
+> cross-env NODE_ENV=development PORT=5000 BASE_PATH=/ tsx server/index.ts
+
+[1G[0K[server] listening on http://0.0.0.0:5000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:24:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AdminDashboard.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:25:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AdminDashboard.tsx, /src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:25:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AdminDashboard.tsx, /src/index.css[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:25:59 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AdminDashboard.tsx, /src/index.css[22m [33m(x4)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:26:29 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/AdminDashboard.tsx, /src/index.css[22m [33m(x5)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:27:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:27:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:27:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m [33m(x3)[39m
+[API] Hit /api/infographics/folders
+[API] Hit /api/local-resources
+Scanning resources root: /home/runner/workspace/public/resources
+Total local resources discovered: 37
+[API] Hit /api/local-resources
+Scanning resources root: /home/runner/workspace/public/resources
+Total local resources discovered: 37
+[API] Hit /api/infographics/folders
+[API] Hit /api/infographics/folders
+[API] Hit /api/local-resources
+Scanning resources root: /home/runner/workspace/public/resources
+Total local resources discovered: 37
+[API] Hit /api/infographics/folders
+[API] Hit /api/local-resources
+Scanning resources root: /home/runner/workspace/public/resources
+Total local resources discovered: 37
+[API] Hit /api/infographics/folders
+[API] Hit /api/local-resources
+Scanning resources root: /home/runner/workspace/public/resources
+Total local resources discovered: 37
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:28:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m [33m(x4)[39m
+[API] Hit /api/infographics/folders
+[API] Hit /api/local-resources
+Scanning resources root: /home/runner/workspace/public/resources
+Total local resources discovered: 37
+[2m6:28:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:28:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+ [33m(x2)[39m
+[2m6:28:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in the <Context.Provider> component:
+
+    at Route (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:197:16)
+    at Switch (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:238:17)
+    at Suspense
+    at Router
+    at Router (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:158:17)
+    at CartProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/components/store/cartContext.tsx:53:32)
+    at AuthProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/components/auth/authContext.tsx:32:32)
+    at AccessibilityProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/context/AccessibilityContext.tsx:7:41)
+    at Provider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/dist-CrJpINbw.js?v=367332cd:35:12)
+    at TooltipProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=367332cd:35:10)
+    at ThemeProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/context/ThemeContext.tsx:25:33)
+    at QueryClientProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/@tanstack_react-query.js?v=367332cd:2549:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+[2m6:28:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:28:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+ [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:28:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+ [33m(x3)[39m
+[2m6:28:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in one of your React components:
+
+    at Lazy
+    at Route (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:197:16)
+    at Switch (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:238:17)
+    at Suspense
+    at Router
+    at Router (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:158:17)
+    at CartProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/components/store/cartContext.tsx:53:32)
+    at AuthProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/components/auth/authContext.tsx:32:32)
+    at AccessibilityProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/context/AccessibilityContext.tsx:7:41)
+    at Provider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/dist-CrJpINbw.js?v=367332cd:35:12)
+    at TooltipProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=367332cd:35:10)
+    at ThemeProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/context/ThemeContext.tsx:25:33)
+    at QueryClientProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/@tanstack_react-query.js?v=367332cd:2549:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+[2m6:28:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:28:39 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+ [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:28:39 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+ [33m(x3)[39m
+[2m6:28:39 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mThe above error occurred in one of your React components:
+
+    at Lazy
+    at Route (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:197:16)
+    at Switch (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:238:17)
+    at Suspense
+    at Router
+    at Router (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/wouter.js?v=367332cd:158:17)
+    at CartProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/components/store/cartContext.tsx:53:32)
+    at AuthProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/components/auth/authContext.tsx:32:32)
+    at AccessibilityProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/context/AccessibilityContext.tsx:7:41)
+    at Provider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/dist-CrJpINbw.js?v=367332cd:35:12)
+    at TooltipProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=367332cd:35:10)
+    at ThemeProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/src/context/ThemeContext.tsx:25:33)
+    at QueryClientProvider (https://efd97b05-0a87-48db-9e7b-0ceea27f68f2-00-1rozgw4mjkgcj.worf.replit.dev/node_modules/.vite/deps/@tanstack_react-query.js?v=367332cd:2549:30)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+[2m6:28:39 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Configuration must contain `projectId`
+[39m > initConfig node_modules/@sanity/client/dist/index.browser.js:387:10
+ > SanityClient.config node_modules/@sanity/client/dist/index.browser.js:2691:86
+ > new SanityClient node_modules/@sanity/client/dist/index.browser.js:2664:9
+ > createClient node_modules/@sanity/client/dist/index.browser.js:2954:11
+ > src/lib/sanityClient.ts:9:22
+    7  |  
+    8  |  // Client used only for URL building (no direct API calls to avoid CORS)
+    9  |  export const client = createClient({
+       |                        ^
+    10 |    projectId,
+    11 |    dataset,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:28:50 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Academy.tsx[22m
+[2m6:28:57 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m`DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+[2m6:28:57 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mWarning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[2m6:29:01 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m`DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+[2m6:29:01 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mWarning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:29:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Academy.tsx[22m
+[2m6:30:08 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mFailed to fetch weather TypeError: Cannot read properties of undefined (reading 'temperature')
+    at http://localhost:5000/src/components/news/RealTimeTicker.tsx:149:45
+    at async Promise.all (index 6)
+    at async fetchWeather (http://localhost:5000/src/components/news/RealTimeTicker.tsx:153:21)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:30:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/news/RealTimeTicker.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:30:48 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/news/RealTimeTicker.tsx[22m [33m(x2)[39m
+[API] Hit /api/infographics/folders
+[API] Hit /api/local-resources
+Scanning resources root: /home/runner/workspace/public/resources
+Total local resources discovered: 37
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m6:35:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/landing/Header.tsx[22m
